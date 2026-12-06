@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <id>ru.local.zero_guard</id>
+  <version>1.2.4</version>
+  <name>Zero Guard</name>
+  <description>Защита аккаунта-нолика: блокировка постановки в очередь случайного боя.</description>
+</root>
